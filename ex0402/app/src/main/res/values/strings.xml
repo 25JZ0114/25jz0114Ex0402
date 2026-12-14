@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">ex0402</string>
+
+
+    <string name="btn_play">▶</string>
+    <string name="btn_pause">||</string>
+
+    <!-- トーストメッセージ -->
+    <string name="msg_select_song">曲を選択してください</string>
+    <string name="msg_play_song">%sを再生します</string>
+    <string name="msg_pause_song">一時停止しました</string>
+
+    <!-- 曲リスト（ここが空だと画面にリストが出ません） -->
+    <string-array name="song_list">
+        <item>Bling-Bang-Bang-Born</item>
+        <item>幾億光年</item>
+        <item>満ちてゆく</item>
+        <item>晩餐歌</item>
+        <item>アイドル</item>
+        <item>タイムパラドックス</item>
+        <item>ケセラセラ</item>
+        <item>オレンジ</item>
+        <item>唱</item>
+        <item>晴る</item>
+    </string-array>
+</resources>
